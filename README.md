@@ -62,9 +62,29 @@ WebStack 有非常多的魔改版本，这是其中一个。如果你对本主�
 
 ### 安装说明
 
-关于 Windows/Linux 下详细的安装与使用说明，请参考文档《WebStack-Hugo | 一个静态响应式导航主题》。
+关于 Windows/macOS/Linux 下详细的安装与使用说明，请参考文档《WebStack-Hugo | 一个静态响应式导航主题》。
 
 - [链接1](https://weiyan.cc/tech/discussions-10/) | [链接2](https://github.com/shenweiyan/Digital-Garden/discussions/10)
+
+#### macOS 快速上手
+
+macOS 用户可通过 [Homebrew](https://brew.sh/) 快速安装 Hugo：
+
+```bash
+# 安装 Hugo
+brew install hugo
+
+# 克隆本主题
+git clone https://github.com/shenweiyan/WebStack-Hugo.git
+
+# 进入示例站点目录
+cd WebStack-Hugo/exampleSite
+
+# 本地预览（主题目录指向上级）
+hugo server --themesDir ../..
+```
+
+浏览器打开 `http://localhost:1313` 即可预览导航站点。
 
 ### 感谢
 
